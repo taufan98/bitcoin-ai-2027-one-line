@@ -1,3 +1,5 @@
+// One Line, 2027: writes a single 140-char Bitcoin/AI prediction for 2027 to /output/entry.txt.
+// Enforces the competition gate: exactly one non-blank line of 1–180 characters.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
